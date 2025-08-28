@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>刻度</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="刻度">
+            <circle id="椭圆形" stroke="#E0E0E0" stroke-width="12" cx="100" cy="100" r="94"></circle>
+            <rect id="矩形" fill="#D8D8D8" opacity="0" x="0" y="0" width="200" height="200"></rect>
+            <line x1="64.7453242" y1="14.4966154" x2="64.7453242" y2="10.9866154" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(64.7453, 12.7416) rotate(-202) translate(-64.7453, -12.7416)"></line>
+            <line x1="82.4459993" y1="9.29541475" x2="82.4459993" y2="5.78541475" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(82.446, 7.5404) rotate(169.25) translate(-82.446, -7.5404)"></line>
+            <line x1="100" y1="7.64380063" x2="100" y2="4.13380063" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(100, 5.8888) rotate(180) translate(-100, -5.8888)"></line>
+            <line x1="117.957263" y1="9.37288843" x2="117.957263" y2="5.86288843" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(117.9573, 7.6179) rotate(191) translate(-117.9573, -7.6179)"></line>
+            <line x1="135.254676" y1="14.4966154" x2="135.254676" y2="10.9866154" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(135.2547, 12.7416) rotate(202) translate(-135.2547, -12.7416)"></line>
+            <line x1="151.256633" y1="22.826707" x2="151.256633" y2="19.316707" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(151.2566, 21.0717) rotate(213) translate(-151.2566, -21.0717)"></line>
+            <line x1="165.375132" y1="34.0570686" x2="165.375132" y2="30.5470686" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(165.3751, 32.3021) rotate(224) translate(-165.3751, -32.3021)"></line>
+            <line x1="177.091381" y1="47.7750336" x2="177.091381" y2="44.2650336" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(177.0914, 46.02) rotate(235) translate(-177.0914, -46.02)"></line>
+            <line x1="185.974859" y1="63.4765267" x2="185.974859" y2="59.9665267" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(185.9749, 61.7215) rotate(246) translate(-185.9749, -61.7215)"></line>
+            <line x1="191.699135" y1="80.5845865" x2="191.699135" y2="77.0745865" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(191.6991, 78.8296) rotate(257) translate(-191.6991, -78.8296)"></line>
+            <line x1="194.053869" y1="98.4705665" x2="194.053869" y2="94.9605665" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(194.0539, 96.7156) rotate(268) translate(-194.0539, -96.7156)"></line>
+            <line x1="192.952534" y1="116.477235" x2="192.952534" y2="112.967235" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(192.9525, 114.7222) rotate(279) translate(-192.9525, -114.7222)"></line>
+            <line x1="188.4356" y1="133.942926" x2="188.4356" y2="130.432926" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(188.4356, 132.1879) rotate(290) translate(-188.4356, -132.1879)"></line>
+            <line x1="180.669043" y1="150.225851" x2="180.669043" y2="146.715851" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(180.669, 148.4709) rotate(301) translate(-180.669, -148.4709)"></line>
+            <line x1="169.938251" y1="164.727684" x2="169.938251" y2="161.217684" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(169.9383, 162.9727) rotate(312) translate(-169.9383, -162.9727)"></line>
+            <line x1="48.7433672" y1="22.826707" x2="48.7433672" y2="19.316707" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(48.7434, 21.0717) rotate(147) translate(-48.7434, -21.0717)"></line>
+            <line x1="34.6248676" y1="34.0570686" x2="34.6248676" y2="30.5470686" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(34.6249, 32.3021) rotate(136) translate(-34.6249, -32.3021)"></line>
+            <line x1="22.9086186" y1="47.7750336" x2="22.9086186" y2="44.2650336" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(22.9086, 46.02) rotate(125) translate(-22.9086, -46.02)"></line>
+            <line x1="14.0251413" y1="63.4765267" x2="14.0251413" y2="59.9665267" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(14.0251, 61.7215) rotate(114) translate(-14.0251, -61.7215)"></line>
+            <line x1="8.30086457" y1="80.5845865" x2="8.30086457" y2="77.0745865" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(8.3009, 78.8296) rotate(103) translate(-8.3009, -78.8296)"></line>
+            <line x1="5.94613063" y1="98.4705665" x2="5.94613063" y2="94.9605665" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(5.9461, 96.7156) rotate(92) translate(-5.9461, -96.7156)"></line>
+            <line x1="7.04746566" y1="116.477235" x2="7.04746566" y2="112.967235" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(7.0475, 114.7222) rotate(81) translate(-7.0475, -114.7222)"></line>
+            <line x1="11.5644004" y1="133.942926" x2="11.5644004" y2="130.432926" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(11.5644, 132.1879) rotate(70) translate(-11.5644, -132.1879)"></line>
+            <line x1="19.3309573" y1="150.225851" x2="19.3309573" y2="146.715851" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(19.331, 148.4709) rotate(59) translate(-19.331, -148.4709)"></line>
+            <line x1="30.0617492" y1="164.727684" x2="30.0617492" y2="161.217684" id="路径" stroke="#B1B1B1" stroke-linecap="round" transform="translate(30.0617, 162.9727) rotate(48) translate(-30.0617, -162.9727)"></line>
+        </g>
+    </g>
+</svg>

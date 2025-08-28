@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>长指针</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="长指针" transform="translate(100, 100) rotate(-270) translate(-100, -100)translate(0, -0)">
+            <rect id="矩形" fill="#D8D8D8" opacity="0" x="0" y="0" width="200" height="200"></rect>
+            <path d="M100.062078,34 L106,98 L105.986908,98.0005749 C105.995591,98.1656484 106,98.3321805 106,98.5 C106,102.642136 103.313708,106 100,106 C96.6862915,106 94,102.642136 94,98.5 C94,98.3321805 94.0044095,98.1656484 94.0130916,98.0005749 L94,98 L99.9379221,34 L100.062078,34 Z" id="形状结合" fill="#3F3A5C"></path>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,2942 @@
+{
+    "Model": [
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "None"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L76-LB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LG77L"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-LB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC86LIA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC86LIB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L76"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L76B"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L76L"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L76LL"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LG77LIC"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L26"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L26B"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L86"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC86LIC"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L96"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L70RE"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L70REL"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L80RE"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L70"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PMTK103*30\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PMTK101*32\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO,R*3F\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PMTK102*31\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L80"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC26GAB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC76GAB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC76GAC"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC76GAB_GLN"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC76GPA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC76GPA_BTG"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC76GPB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC86GAA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC86GAB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC86GAB_BTK"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC86GLA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC86GPA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC86GPB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC26G-TAA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC29HEA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC29HBA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC29HCA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC29HDA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC29HAA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC29HBS"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC79HAL"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC79HAL_MT"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC02HAA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC02HBA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC02HCA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L89HA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L89HB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC79HBA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PAIR006*3C\r\n",
+                "HEX": ""
+            },
+            "Full": "$PAIR007*3D\r\n",
+            "Hot": {
+                "ASCII": "$PAIR004*3E\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PAIR023*3B\r\n",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PAIR005*3F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC79HBA_GLN"
+        },
+        {
+            "Cold": {
+                "ASCII": "$RESET,0,h85*00\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$RESET,0,h00*0D\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PDTINFO,*62\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$RESET,0,h01*0C\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L26C"
+        },
+        {
+            "Cold": {
+                "ASCII": "$RESET,0,h85*00\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$RESET,0,h00*0D\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PDTINFO,*62\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$RESET,0,h01*0C\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L76C"
+        },
+        {
+            "Cold": {
+                "ASCII": "$RESET,0,h85*00\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$RESET,0,h00*0D\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PDTINFO,*62\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$RESET,0,h01*0C\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L26C R2.0"
+        },
+        {
+            "Cold": {
+                "ASCII": "$RESET,0,h85*00\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$RESET,0,h00*0D\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PDTINFO,*62\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$RESET,0,h01*0C\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L76C R2.0"
+        },
+        {
+            "Cold": {
+                "ASCII": "$RESET,0,h85*00\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$RESET,0,h00*0D\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PDTINFO,*62\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$RESET,0,h01*0C\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L26C R3.0"
+        },
+        {
+            "Cold": {
+                "ASCII": "$RESET,0,h85*00\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$RESET,0,h00*0D\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PDTINFO,*62\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$RESET,0,h01*0C\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L76C R3.0"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PCAS10,2*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PCAS10,0*1C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PCAS10,1*1D\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L76KA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PCAS10,2*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PCAS10,0*1C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PCAS10,1*1D\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L76KB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PCAS10,2*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PCAS10,0*1C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PCAS10,1*1D\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L26KA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PCAS10,2*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PCAS10,0*1C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PCAS10,1*1D\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "L26KB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PCAS10,2*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PCAS10,0*1C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PCAS10,1*1D\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC03KAAMD"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PGKC030,4,1*29\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PGKC030,1,1*2C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PGKC462,3*30\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PGKC030,2,1*2F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC76FA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PGKC030,4,1*29\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PGKC030,1,1*2C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PGKC462,3*30\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PGKC030,2,1*2F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC76FA_GLN"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PGKC030,4,1*29\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PGKC030,1,1*2C\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PGKC462,3*30\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PGKC030,2,1*2F\r\n",
+                "HEX": ""
+            },
+            "baudRate": "9600",
+            "name": "LC76FB"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PQCOLD*05\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PQHOT*52\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQEGMR,0,5*19\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQVERNO*41\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PQWARM*08\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC79DA"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PQTMCOLD*1C\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PQTMHOT*4B\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PQTMWARM*11\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC79DC"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PQTMCOLD*1C\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PQTMHOT*4B\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PQTMWARM*11\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC79DD"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DC"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PQTMCOLD*1C\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PQTMHOT*4B\r\n",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PQTMWARM*11\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC79DD"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DA"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DA_HYF"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DA_SCY"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DA_CSA2"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC79DF"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DB"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DE"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 FF FF 01 00 0D 5F"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 00 00 01 00 0F 66"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,0,5*00\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "B5 62 06 04 04 00 01 00 01 00 10 6A"
+            },
+            "baudRate": "115200",
+            "name": "LC29DF"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 01 48 22"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 03 4A 24"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 02 49 23"
+            },
+            "baudRate": "115200",
+            "name": "LC29Y"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 01 48 22"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 03 4A 24"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 02 49 23"
+            },
+            "baudRate": "115200",
+            "name": "LC760Z"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 01 48 22"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 03 4A 24"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 02 49 23"
+            },
+            "baudRate": "115200",
+            "name": "LC760Z_GLN"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 01 48 22"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 03 4A 24"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 02 49 23"
+            },
+            "baudRate": "115200",
+            "name": "LC760Z_BWV"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 01 48 22"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 03 4A 24"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 02 49 23"
+            },
+            "baudRate": "115200",
+            "name": "LC260Z"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 01 48 22"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 03 4A 24"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 02 49 23"
+            },
+            "baudRate": "115200",
+            "name": "LC260Z_GLN"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 01 48 22"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 03 4A 24"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "$PQTMEGMR,R,5*62\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "F1 D9 06 40 01 00 02 49 23"
+            },
+            "baudRate": "115200",
+            "name": "LC260Z_GN2"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-DR(AA)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-DR(ADR)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-DR(UDR)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-DR(ADRC)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-P"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC98S(IA)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC98S(IB)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC98S(IC)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-T"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-T(B)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1500*27\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "L26-T(D)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 E0 82 D0 67"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "$PSTMDUMPCHIPID*09\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1,63*3B\r\n",
+                "HEX": "D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AA)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 E0 82 D0 67"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "$PSTMDUMPCHIPID*09\r\n",
+                "HEX": "D3 00 06 3E 71 20 04 30 00 69 D9 9B"
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1,63*3B\r\n",
+                "HEX": "D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AD)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "$PSTMDUMPCHIPID*09\r\n",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1,63*3B\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AF)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 E0 82 D0 67"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": "D3 00 06 3E 71 20 04 30 00 69 D9 9B"
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": "D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AH)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 E0 82 D0 67"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": "D3 00 06 3E 71 20 04 30 00 69 D9 9B"
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": "D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AI)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 E0 82 D0 67"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": "D3 00 06 3E 71 20 04 30 00 69 D9 9B"
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": "D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AJ)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 E0 82 D0 67"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": "D3 00 06 3E 71 20 04 30 00 69 D9 9B"
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": "D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AK)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PQTMCOLD*1C\r\n",
+                "HEX": "2E 31 00 00 9C FF E9 F8 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 FF 0F 00 00"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PQTMHOT*4B\r\n",
+                "HEX": "2E 31 00 00 35 D9 0C 95 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 01 00 00 00"
+            },
+            "Restart": "$PQTMSRR*4B\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PQTMWARM*11\r\n",
+                "HEX": "2E 31 00 00 5B 0D 88 96 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 01 02 00 00"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AM)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PQTMCOLD*1C\r\n",
+                "HEX": "2E 31 00 00 9C FF E9 F8 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 FF 0F 00 00"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PQTMHOT*4B\r\n",
+                "HEX": "2E 31 00 00 35 D9 0C 95 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 01 00 00 00"
+            },
+            "Restart": "$PQTMSRR*4B\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PQTMWARM*11\r\n",
+                "HEX": "2E 31 00 00 5B 0D 88 96 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 01 02 00 00"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AP)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "2E 31 00 00 9C FF E9 F8 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 FF 0F 00 00"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "2E 31 00 00 35 D9 0C 95 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 01 00 00 00"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "2E 31 00 00 5B 0D 88 96 02 00 CA 32 00 00 00 00 04 00 00 00 00 00 00 00 01 02 00 00"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AQ)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 E0 82 D0 67"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": "D3 00 06 3E 71 20 04 30 00 69 D9 9B"
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": "D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AR)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Restart": "$PQTMSRR*4B\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PQTMVERNO*58\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "baudRate": "460800",
+            "name": "LG69T(AR)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "baudRate": "",
+            "name": "LG69T(TA)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1,63*3B\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "460800",
+            "name": "LC99T(IA)"
+        },
+        {
+            "Cold": {
+                "ASCII": "$PSTMCOLD*1E\r\n",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "$PSTMHOT*49\r\n",
+                "HEX": ""
+            },
+            "Restart": "$PSTMSRR*49\r\n",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "$PSTMGETPAR,1,63*3B\r\n",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "$PSTMWARM*13\r\n",
+                "HEX": ""
+            },
+            "baudRate": "115200",
+            "name": "LC29T(AA)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": "0F F0 5A 03 00 19 00 04 00 00 00 00 FD A7 84 F9 D3 00 07 3E 71 00 00 00 00 F0 47 9E EE"
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": "0F F0 5A 03 00 19 00 13 00 00 00 00 C4 D7 13 82 D3 00 07 3E 71 00 00 00 00 20 A8 34 11"
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": "(0F F0 5A 03 00 1A 00 0A 00 00 00 00 7A C2 83 2D) D3 00 08 3E 71 20 04 28 FF FF FC E5 E1 87"
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": "0F F0 5A 03 00 19 00 01 00 00 00 00 86 1E 9F 54 D3 00 07 3E 71 00 00 00 00 00 A4 E5 F8"
+            },
+            "baudRate": "460800",
+            "name": "LC99T(AB)"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "baudRate": "",
+            "name": "LR100A"
+        },
+        {
+            "Cold": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Full": "",
+            "Hot": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "Restart": "",
+            "SN": {
+                "ASCII": "",
+                "HEX": "51 47 06 02 01 00 01 0A 2A"
+            },
+            "VER": {
+                "ASCII": "",
+                "HEX": "51 47 06 01 00 00 07 1B"
+            },
+            "Warm": {
+                "ASCII": "",
+                "HEX": ""
+            },
+            "baudRate": "460800",
+            "name": "LUA600A(00AA)"
+        }
+    ]
+}

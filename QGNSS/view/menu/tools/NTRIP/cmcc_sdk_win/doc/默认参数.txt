@@ -1,0 +1,28 @@
+/*用户连接中移服务器配置*/
+server_ip:sdk.pnt.10086.cn      //差分服务器地址
+port: 8101，8102，8103，8104，8105    //分别对应坐标系CGCS2000（全国统一基准坐标系）,WGS84,ITRF2008，CGCS2000（省CORS符合坐标系），自定义历元框架
+
+/*用户配置结构体UserNtripInfo_t(见libapi.h或下图)配置*/
+/* --------------------------------- UserNtripInfo_t --------------------------------- */
+typedef struct 
+{
+    char user[MAX_BUFF_SIZE];       //用户名
+    char pwd[MAX_BUFF_SIZE];        //密码
+    char device_id[MAX_BUFF_SIZE];  //设备ID
+    char mountpoint[MAX_BUFF_SIZE]; //挂载点，详细信息参考开发指南
+    ENUM_AUTHTYPE authtype;         //鉴权方式
+    int Freq;                       //播发频率间隔，目前只支持1s、5s、10s、15s、20s、30s、45s、60s
+} UserNtripInfo_t, *pUserNtripInfo_t;
+
+/* --------------------------------- FrameEpochInfo_t --------------------------------- */
+typedef struct
+{
+    char frame[MAX_BUFF_SIZE];      //框架
+    char epoch[MAX_BUFF_SIZE];      //历元
+} FrameEpochInfo_t, *pFrameEpochInfo_t;
+
+authtype鉴权方式：有CMCC_AUTHTYPE_A（1001）、CMCC_AUTHTYPE_B（1002）、CMCC_AUTHTYPE_D（1004）、CMCC_AUTHTYPE_E（1005)四种，根据购买的账号类型选择对应authtype
+1001                          //差分账号密码方式登录,需配置user、pwd,  无需配置device_id
+1002                          //设备ID方式登录，需配置device_id,    无需配置user、pwd
+1004                          //企业池账号方式登录，需配置user、pwd、device_id，device_id为自定义子账号
+1005                          //时间池账号方式登录，需配置user、pwd、device_id，device_id为自定义子账号

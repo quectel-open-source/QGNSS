@@ -1,0 +1,68 @@
+('D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\ntrip_caster.exe',
+ True,
+ False,
+ True,
+ 'G:\\Python\\lib\\site-packages\\PyInstaller\\bootloader\\images\\icon-console.ico',
+ versioninfo.VSVersionInfo(ffi=versioninfo.FixedFileInfo(filevers=(3, 8, 10150, 1013), prodvers=(3, 8, 10150, 1013), mask=0x3f, flags=0x0, OS=0x4, fileType=1, subtype=0x0, date=(0, 0)), kids=[versioninfo.StringFileInfo([versioninfo.StringTable('000004b0', [versioninfo.StringStruct('CompanyName', 'Python Software Foundation'), versioninfo.StringStruct('FileDescription', 'Python'), versioninfo.StringStruct('FileVersion', '3.8.10'), versioninfo.StringStruct('InternalName', 'Python Console'), versioninfo.StringStruct('LegalCopyright', 'Copyright © 2001-2021 Python Software Foundation. Copyright © 2000 BeOpen.com. Copyright © 1995-2001 CNRI. Copyright © 1991-1995 SMC.'), versioninfo.StringStruct('OriginalFilename', 'python.exe'), versioninfo.StringStruct('ProductName', 'Quectel GNSS'), versioninfo.StringStruct('ProductVersion', '3.8.10')])]), versioninfo.VarFileInfo([versioninfo.VarStruct('Translation', [0, 1200])])]),
+ False,
+ False,
+ b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<assembly xmlns='
+ b'"urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">\n  <trustInfo x'
+ b'mlns="urn:schemas-microsoft-com:asm.v3">\n    <security>\n      <requested'
+ b'Privileges>\n        <requestedExecutionLevel level="asInvoker" uiAccess='
+ b'"false"/>\n      </requestedPrivileges>\n    </security>\n  </trustInfo>\n  '
+ b'<compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">\n    <'
+ b'application>\n      <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f'
+ b'0}"/>\n      <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"/>\n '
+ b'     <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}"/>\n      <s'
+ b'upportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}"/>\n      <supporte'
+ b'dOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>\n    </application>\n  <'
+ b'/compatibility>\n  <application xmlns="urn:schemas-microsoft-com:asm.v3">'
+ b'\n    <windowsSettings>\n      <longPathAware xmlns="http://schemas.micros'
+ b'oft.com/SMI/2016/WindowsSettings">true</longPathAware>\n    </windowsSett'
+ b'ings>\n  </application>\n  <dependency>\n    <dependentAssembly>\n      <ass'
+ b'emblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version='
+ b'"6.0.0.0" processorArchitecture="*" publicKeyToken="6595b64144ccf1df" langua'
+ b'ge="*"/>\n    </dependentAssembly>\n  </dependency>\n</assembly>',
+ True,
+ False,
+ None,
+ None,
+ None,
+ 'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\ntrip_caster.pkg',
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\build\\ntrip_caster\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'G:\\Python\\lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'G:\\Python\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('use_with_windows',
+   'D:\\GNSS_V2\\tools\\QGNSS\\submodule\\ql_ntrip\\src\\use_with_windows.py',
+   'PYSOURCE')],
+ [],
+ False,
+ False,
+ 1751529210,
+ [('run.exe',
+   'G:\\Python\\lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\run.exe',
+   'EXECUTABLE')],
+ 'G:\\Python\\python310.dll')

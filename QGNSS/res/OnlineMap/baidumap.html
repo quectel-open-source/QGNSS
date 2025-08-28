@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
+	<style type="text/css">
+		body,
+		html {
+			width: 100%;
+			height: 100%;
+			margin: 0;
+		}
+
+		#allmap {
+			height: 100%;
+			width: 100%;
+		}
+
+		ul li {
+			list-style: none;
+		}
+
+		.btn-wrap {
+			z-index: 999;
+			position: fixed;
+			bottom: 3.5rem;
+			margin-left: 3rem;
+			padding: 1rem 1rem;
+			border-radius: .25rem;
+			background-color: #fff;
+			box-shadow: 0 2px 6px 0 rgba(27, 142, 236, 0.5);
+		}
+
+		.btn {
+			width: 75px;
+			height: 30px;
+			float: left;
+			background-color: #fff;
+			color: rgba(27, 142, 236, 1);
+			font-size: 14px;
+			border: 1px solid rgba(27, 142, 236, 1);
+			border-radius: 5px;
+			margin: 0 5px;
+			text-align: center;
+			line-height: 30px;
+		}
+
+		.btn:hover {
+			background-color: rgba(27, 142, 236, 0.8);
+			color: #fff;
+		}
+	</style>
+	<script type="text/javascript" src="https://api.map.baidu.com/api?v=1.0&&type=webgl&ak=pNqalMudVUlWAZsHIiwIL49Vo2pBbSDU"></script>
+	<title>BD Map</title>
+</head>
+
+<body>
+	<div id="allmap"></div>
+	<!-- <ul class="btn-wrap" style="z-index: 99;">
+		<li class="light btn" onclick="addmarker(117,34)">添加覆盖物</li>
+		<li class="night btn" onclick="remove_overlay()">清除覆盖物</li>
+	</ul> -->
+</body>
+
+</html>
+<script type="text/javascript">
+	var map = new BMapGL.Map('allmap');
+	var point = new BMapGL.Point(116.404, 39.915);
+	map.centerAndZoom(point, 15);
+	map.enableScrollWheelZoom(true);
+	//坐标转换完之后的回调函数
+	translateCallback = function (data) {
+		if (data.status === 0) {
+			var marker = new BMapGL.Marker(data.points[0]);
+			map.addOverlay(marker);
+			map.setCenter(data.points[0]);
+		}
+	}
+	// 添加覆盖物
+	function addmarker(Lon, Lat) {
+		var convertor = new BMapGL.Convertor();
+		var pointArr = [];
+		pointArr.push(new BMapGL.Point(Lon, Lat));
+		convertor.translate(pointArr, COORDINATES_WGS84, COORDINATES_BD09, translateCallback);
+	}
+	//清除覆盖物
+	function remove_overlay() {
+		map.clearOverlays();
+	}
+</script>

@@ -1,0 +1,5861 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>configurationAll</class>
+ <widget class="QDialog" name="configurationAll">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>614</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <family>Arial</family>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="../../../../res/res.qrc">
+    <normaloff>:/images/Cofignation.svg</normaloff>:/images/Cofignation.svg</iconset>
+  </property>
+  <layout class="QGridLayout" name="gridLayout_8">
+   <property name="leftMargin">
+    <number>9</number>
+   </property>
+   <item row="0" column="1">
+    <widget class="QStackedWidget" name="stackedWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="page"/>
+     <widget class="QWidget" name="page_PQTMCOLD">
+      <layout class="QGridLayout" name="gridLayout_23">
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_121">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_474">
+         <property name="text">
+          <string>Performs a cold start.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_121">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>91</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_121">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>198</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="GC_PQTMCOLD">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_473">
+         <property name="text">
+          <string>PQTMCOLD</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMWARM">
+      <layout class="QGridLayout" name="gridLayout_228">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_483">
+         <property name="text">
+          <string>PQTMWARM</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_122">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_475">
+         <property name="text">
+          <string>Performs a warm start.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_122">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>241</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_122">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>158</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="GC_PQTMWARM">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMHOT">
+      <layout class="QGridLayout" name="gridLayout_229">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_490">
+         <property name="text">
+          <string>PQTMHOT</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_123">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_476">
+         <property name="text">
+          <string>Performs a hot start.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_123">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>331</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_123">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>214</width>
+           <height>18</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="GC_PQTMHOT">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMSRR">
+      <layout class="QGridLayout" name="gridLayout_232">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_492">
+         <property name="text">
+          <string>PQTMSRR</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_124">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_493">
+         <property name="text">
+          <string>Performs a system reset. The receiver will be rebooted.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_124">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>365</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_124">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>292</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="GC_PQTMSRR">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMVERNO">
+      <layout class="QGridLayout" name="gridLayout_24">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_512">
+         <property name="text">
+          <string>PQTMVERNO</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_136">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_513">
+         <property name="text">
+          <string>Queries the firmware version information.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QGroupBox" name="groupBox_214">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_22">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_27">
+            <property name="maximumSize">
+             <size>
+              <width>45</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>VerType</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBox_PQTMVERNOVerType">
+            <item>
+             <property name="text">
+              <string>MainVer</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>SubVer</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0" colspan="2">
+           <widget class="QLineEdit" name="lineEdit_MainVersion">
+            <property name="text">
+             <string/>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+            </property>
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+            <property name="placeholderText">
+             <string/>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <spacer name="verticalSpacer_2">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>272</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_2">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>504</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="poll_PQTMVERNO">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGCNST">
+      <layout class="QGridLayout" name="gridLayout_5">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_494">
+         <property name="text">
+          <string>PQTMCFGCNST</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_125">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_495">
+         <property name="text">
+          <string>Sets/gets the GNSS constellation configuration.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_125">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>365</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_125">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>214</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGCNST">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGCNST">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QGroupBox" name="groupBox_28">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_62">
+          <item row="0" column="4">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGCNSTQZSS">
+            <property name="text">
+             <string>QZSS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGCNSTGalileo">
+            <property name="text">
+             <string>Galileo</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGCNSTGLONASS">
+            <property name="text">
+             <string>GLONASS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGCNSTBDS">
+            <property name="text">
+             <string>BDS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGCNSTGPS">
+            <property name="text">
+             <string>GPS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="5">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGCNSTNavIC">
+            <property name="text">
+             <string>NavIC</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGFIXRATE">
+      <layout class="QGridLayout" name="gridLayout_13">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_498">
+         <property name="text">
+          <string>PQTMCFGFIXRATE</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_127">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_499">
+         <property name="text">
+          <string>Sets/gets the position fix interval.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_134">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>272</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_127">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>423</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGFIXRATE">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGFIXRATE">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QGroupBox" name="groupBox_7">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_12">
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGFIXRATEInterval">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>100 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>200 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>500 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1000 ms</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_10">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Interval</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGNMEADP">
+      <layout class="QGridLayout" name="gridLayout_25">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_514">
+         <property name="text">
+          <string>PQTMCFGNMEADP</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_137">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_11">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_14">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_23">
+            <property name="maximumSize">
+             <size>
+              <width>54</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>UTC_DP</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QSpinBox" name="spinBoxUTC_DP">
+            <property name="maximum">
+             <number>3</number>
+            </property>
+            <property name="value">
+             <number>3</number>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QLabel" name="label_24">
+            <property name="maximumSize">
+             <size>
+              <width>54</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>POS_DP</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QSpinBox" name="spinBoxPOS_DP">
+            <property name="maximum">
+             <number>8</number>
+            </property>
+            <property name="value">
+             <number>6</number>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="4">
+           <widget class="QLabel" name="label_25">
+            <property name="maximumSize">
+             <size>
+              <width>54</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>ALT_DP</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="5">
+           <widget class="QSpinBox" name="spinBoxALT_DP">
+            <property name="maximum">
+             <number>3</number>
+            </property>
+            <property name="value">
+             <number>3</number>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_26">
+            <property name="text">
+             <string>DOP_DP</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QSpinBox" name="spinBoxDOP_DP">
+            <property name="maximum">
+             <number>3</number>
+            </property>
+            <property name="value">
+             <number>2</number>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QLabel" name="label_29">
+            <property name="text">
+             <string>SPD_DP</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
+           <widget class="QSpinBox" name="spinBoxSPD_DP">
+            <property name="maximum">
+             <number>3</number>
+            </property>
+            <property name="value">
+             <number>3</number>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="4">
+           <widget class="QLabel" name="label_30">
+            <property name="text">
+             <string>COG_DP</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="5">
+           <widget class="QSpinBox" name="spinBoxCOG_DP">
+            <property name="maximum">
+             <number>3</number>
+            </property>
+            <property name="value">
+             <number>2</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_136">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>230</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_134">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>423</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGNMEADP">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGNMEADP">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="3">
+        <widget class="QLabel" name="label_515">
+         <property name="text">
+          <string>Configures the decimal places of NMEA messages.</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGMSGRATE">
+      <layout class="QGridLayout" name="gridLayout_27">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_518">
+         <property name="text">
+          <string>PQTMCFGMSGRATE</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_138">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_519">
+         <property name="text">
+          <string>Configures the message output rate on the current port.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_12">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_26">
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGMSGRATEMsgName">
+            <property name="enabled">
+             <bool>true</bool>
+            </property>
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>RMC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>GGA</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>GSV</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>GSA</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>VTG</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>GLL</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>GST</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PQTMODO</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PQTMGEOFENCESTATUS</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PQTMANTENNASTATUS</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PQTMGNSSTEMP</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PQTMVEHMSG</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PQTMSENMSG</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PQTMTAR</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>RTCM3-1006</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>RTCM3-1077</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>RTCM3-1097</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>RTCM3-1117</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>RTCM3-1127</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QSpinBox" name="spinBoxPQTMCFGMSGRATERate">
+            <property name="maximum">
+             <number>20</number>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="labelPQTMCFGMSGRATEMsgVer">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="text">
+             <string>MsgVer</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_31">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>MsgName</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGMSGRATEMsgVer">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="placeholderText">
+             <string>Message version. Optional.</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_32">
+            <property name="text">
+             <string>Rate</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_52">
+            <property name="text">
+             <string>PortID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_80">
+            <property name="text">
+             <string>PortType</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGMSGRATEPortType">
+            <item>
+             <property name="text">
+              <string>1 = UART</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGMSGRATEPortID">
+            <item>
+             <property name="text">
+              <string>1 = Port 1</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Port 2</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_137">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>218</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_136">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>423</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGMSGRATE">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGMSGRATE">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGUART">
+      <layout class="QGridLayout" name="gridLayout_31">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_521">
+         <property name="text">
+          <string>PQTMCFGUART</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_139">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_520">
+         <property name="text">
+          <string>Sets/gets the baud rate and related configuration of the UART interface.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_13">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_28">
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGUARTBaudRate">
+            <property name="currentIndex">
+             <number>2</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>115200</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>230400</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>460800</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>921600</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_36">
+            <property name="text">
+             <string>StopBit</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_34">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Index</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_35">
+            <property name="text">
+             <string>Parity</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGUARTIndex">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>None</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = UART 1</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = UART 2</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGUARTParity">
+            <item>
+             <property name="text">
+              <string>0 = No parity</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Odd parity</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Even parity</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGUARTFlowCtrl">
+            <item>
+             <property name="text">
+              <string>0 = None</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = HW_RTS</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = HW_CTS</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>3 = HW_RTS_CTS</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_33">
+            <property name="text">
+             <string>BaudRate</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGUARTStopBit">
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0.5 = 0.5 stop bit</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = 1 stop bit</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = 2 stop bits</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_37">
+            <property name="text">
+             <string>FlowCtrl</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_38">
+            <property name="text">
+             <string>DataBit</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGUARTDataBit">
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>7 = 7 bits</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>8 = 8 bits</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_138">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>137</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_137">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>423</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGUART">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGUART">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGPROT">
+      <layout class="QGridLayout" name="gridLayout_44">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_545">
+         <property name="text">
+          <string>PQTMCFGPROT</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_157">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_546">
+         <property name="text">
+          <string>Configures the protocol for the input and output of the port.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_23">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_43">
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPROTInputProt">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>NMEA</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_78">
+            <property name="text">
+             <string>OutputProt</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPROTPortType">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>1 = UART</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPROTPortID">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>1 = Port 1</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Port 2</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPROTOutputProt">
+            <item>
+             <property name="text">
+              <string>NMEA</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>RTCM3</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>NMEA + RTCM3</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_70">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>PortType</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_81">
+            <property name="text">
+             <string>InputProt</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_79">
+            <property name="text">
+             <string>PortID</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_148">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>304</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_147">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>531</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGPROT">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGPROT">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMSAVEPAR">
+      <layout class="QGridLayout" name="gridLayout_33">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_596">
+         <property name="text">
+          <string>PQTMSAVEPAR</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_153">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_593">
+         <property name="text">
+          <string>Saves the configurations set via PQTM commands into NVM.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_153">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>319</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_154">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>504</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="GC_PQTMSAVEPAR">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMRESTOREPAR">
+      <layout class="QGridLayout" name="gridLayout_34">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_594">
+         <property name="text">
+          <string>PQTMRESTOREPAR</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_152">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_595">
+         <property name="text">
+          <string>Restores all configurations to default values.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_152">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>319</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_152">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>504</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="GC_PQTMRESTOREPAR">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMGNSSSTART">
+      <layout class="QGridLayout" name="gridLayout_54">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_605">
+         <property name="text">
+          <string>PQTMGNSSSTART</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_158">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_606">
+         <property name="text">
+          <string>Starts GNSS engine.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_157">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>432</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_153">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>612</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="Setting_PQTMGNSSSTART">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMGNSSSTOP">
+      <layout class="QGridLayout" name="gridLayout_55">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_607">
+         <property name="text">
+          <string>PQTMGNSSSTOP</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_159">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_608">
+         <property name="text">
+          <string>Stops GNSS engine.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_158">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>446</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_158">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>612</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="Setting_PQTMGNSSSTOP">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_POTMCFGFIXRATE">
+      <layout class="QGridLayout" name="gridLayout_57">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_547">
+         <property name="text">
+          <string>PQTMCFGFIXRATE</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_160">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_548">
+         <property name="text">
+          <string>Configures the position fix rate.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_24">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_56">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_82">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Interval</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPOTMCFGFIXRATEInterval">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>100</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>200</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>500</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1000</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_149">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>389</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_148">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>531</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_POTMCFGFIXRATE">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_POTMCFGFIXRATE">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGSBAS">
+      <layout class="QGridLayout" name="gridLayout_59">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_549">
+         <property name="text">
+          <string>PQTMCFGSBAS</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_161">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_550">
+         <property name="text">
+          <string>Configures the SBAS configuration.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_25">
+         <property name="title">
+          <string>Value of SBAS configuration:</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_58">
+          <item row="0" column="4">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGSBASMSAS">
+            <property name="text">
+             <string>MSAS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGSBASEGNOS">
+            <property name="text">
+             <string>EGNOS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGSBASSDCM">
+            <property name="text">
+             <string>SDCM</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGSBASBDSBAS">
+            <property name="text">
+             <string>BDSBAS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGSBASWAAS">
+            <property name="text">
+             <string>WAAS</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="5">
+           <widget class="QCheckBox" name="checkBox_PQTMCFGSBASGAGAN">
+            <property name="text">
+             <string>GAGAN</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_150">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>376</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_149">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>531</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGSBAS">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGSBAS">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMUNIQID">
+      <layout class="QGridLayout" name="gridLayout_60">
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMUNIQID">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_551">
+         <property name="text">
+          <string>PQTMUNIQID</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_162">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_552">
+         <property name="text">
+          <string>Queries the unique ID of the module.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QGroupBox" name="groupBox_27">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_61">
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEdit_PQTMUNIQIDLenth"/>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label">
+            <property name="text">
+             <string>Lenth</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_3">
+            <property name="text">
+             <string>ID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="lineEdit_PQTMUNIQIDID"/>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_150">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>612</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <spacer name="verticalSpacer_151">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>372</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGRTCM">
+      <layout class="QGridLayout" name="gridLayout_10">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_553">
+         <property name="text">
+          <string>PQTMCFGRTCM</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_163">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_554">
+         <property name="text">
+          <string>This command is used to configure RTCM.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_26">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_63">
+          <item row="5" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGRTCMEPH_Mode">
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = Disable</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Output when updating</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Output when updating and output at certain intervals</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>3 = Output on each epoch</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_83">
+            <property name="text">
+             <string>MEAS_Config</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_85">
+            <property name="text">
+             <string>MEAS_Flag</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QSpinBox" name="spinBoxPQTMCFGRTCMMSM_ElevThd">
+            <property name="minimum">
+             <number>-90</number>
+            </property>
+            <property name="maximum">
+             <number>90</number>
+            </property>
+            <property name="value">
+             <number>-90</number>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_7">
+            <property name="text">
+             <string>MSM_Type</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QSpinBox" name="spinBoxPQTMCFGRTCMEPH_Interval">
+            <property name="maximum">
+             <number>7200</number>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QSpinBox" name="spinBoxPQTMCFGRTCMMSM_Type">
+            <property name="minimum">
+             <number>1</number>
+            </property>
+            <property name="maximum">
+             <number>7</number>
+            </property>
+            <property name="value">
+             <number>7</number>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_86">
+            <property name="text">
+             <string>MSM_ElevThd</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_84">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>MSM_Mode</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGRTCMMSM_Mode">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = Not output MSM when no satellite searched.</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Output MSM header when no satellite searched.</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_8">
+            <property name="text">
+             <string>EPH_Mode</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="label_9">
+            <property name="text">
+             <string>EPH_Interval</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QSplitter" name="splitter_2">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <widget class="QCheckBox" name="checkBoxPQTMCFGRTCMMEAS_FlagPR">
+             <property name="text">
+              <string>PR (Pseudorange) valid flag</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+            <widget class="QCheckBox" name="checkBoxPQTMCFGRTCMMEAS_FlagDoppler">
+             <property name="text">
+              <string>Doppler valid flag</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+            <widget class="QCheckBox" name="checkBoxPQTMCFGRTCMMEAS_FlagCP">
+             <property name="text">
+              <string>CP (Carrier Phase) valid flag</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QSplitter" name="splitter_3">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <widget class="QCheckBox" name="checkBoxPQTMCFGRTCMMEAS_ConfigTSD">
+             <property name="text">
+              <string>The sign of doppler</string>
+             </property>
+            </widget>
+            <widget class="QCheckBox" name="checkBoxPQTMCFGRTCMMEAS_ConfigSmoothPR">
+             <property name="text">
+              <string>Smooth PR</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+            <widget class="QCheckBox" name="checkBoxPQTMCFGRTCMMEAS_ConfigClock">
+             <property name="text">
+              <string>Clock compensation</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_159">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>132</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_151">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>532</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGRTCM">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGRTCM">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGNMEATID">
+      <layout class="QGridLayout" name="gridLayout_65">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_556">
+         <property name="text">
+          <string>PQTMCFGNMEATID</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_164">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_555">
+         <property name="text">
+          <string>Configures the NMEA Talker ID.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_29">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_64">
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGNMEATIDGSV_TalkerID">
+            <item>
+             <property name="text">
+              <string>0</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_43">
+            <property name="text">
+             <string>GSV_TalkerID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_87">
+            <property name="maximumSize">
+             <size>
+              <width>81</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Main_TalkerID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGNMEATIDMain_TalkerID">
+            <property name="maxLength">
+             <number>2</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_160">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>265</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_159">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>532</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGNMEATID">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGNMEATID">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_2"/>
+     <widget class="QWidget" name="page_5"/>
+     <widget class="QWidget" name="page_11"/>
+     <widget class="QWidget" name="page_12"/>
+     <widget class="QWidget" name="page_13"/>
+     <widget class="QWidget" name="page_14"/>
+     <widget class="QWidget" name="page_7"/>
+     <widget class="QWidget" name="page_8"/>
+     <widget class="QWidget" name="page_9"/>
+     <widget class="QWidget" name="page_PQTMDEBUGON">
+      <layout class="QGridLayout" name="gridLayout_35">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_597">
+         <property name="text">
+          <string>PQTMDEBUGON</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_154">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_598">
+         <property name="text">
+          <string>Enables debug log output.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_154">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>319</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_155">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>504</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="set_PQTMDEBUGON">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMDEBUGOFF">
+      <layout class="QGridLayout" name="gridLayout_36">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_600">
+         <property name="text">
+          <string>PQTMDEBUGOFF</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_155">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_599">
+         <property name="text">
+          <string>Disables debug log output.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_155">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>319</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_156">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>504</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="set_PQTMDEBUGOFF">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGPPS">
+      <layout class="QGridLayout" name="gridLayout_38">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_522">
+         <property name="text">
+          <string>PQTMCFGPPS</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_141">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_523">
+         <property name="text">
+          <string>Sets/gets the baud rate and related configuration of the UART interface.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_14">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_37">
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPPSEnable">
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = Disable</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Enable</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_39">
+            <property name="text">
+             <string>Polarity</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_40">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Index</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_41">
+            <property name="text">
+             <string>Mode</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPPSIndex">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>1 = PPS1</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPPSMode">
+            <item>
+             <property name="text">
+              <string>1 = PPS always output</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = PPS output in 2D fix</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>3 = PPS output in 3D fix</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPPSInterval">
+            <item>
+             <property name="text">
+              <string>0 = Every second</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Odd seconds</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Even seconds</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_42">
+            <property name="text">
+             <string>Enable</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGPPSPolarity">
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = Low</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = High</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_PQTMCFGPPSInterval">
+            <property name="text">
+             <string>Interval</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_47">
+            <property name="text">
+             <string>Duration</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QSpinBox" name="spinBoxPQTMCFGPPSDuration">
+            <property name="suffix">
+             <string>ms</string>
+            </property>
+            <property name="maximum">
+             <number>900</number>
+            </property>
+            <property name="value">
+             <number>100</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_139">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>137</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_138">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>423</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGPPS">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGPPS">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGODO">
+      <layout class="QGridLayout" name="gridLayout_40">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_525">
+         <property name="text">
+          <string>PQTMCFGODO</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_142">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_524">
+         <property name="text">
+          <string>Sets/gets odometer feature.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_15">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_39">
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGODOState">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = Disabled</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Enabled</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_49">
+            <property name="text">
+             <string>InitDist</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGODOInitDist">
+            <property name="text">
+             <string>0</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_54">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>State</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_141">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>245</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_139">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>423</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGODO">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGODO">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMRESETODO">
+      <layout class="QGridLayout" name="gridLayout_41">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_602">
+         <property name="text">
+          <string>PQTMRESETODO</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_156">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_601">
+         <property name="text">
+          <string>Sets/gets odometer feature.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <spacer name="verticalSpacer_156">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>319</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="horizontalSpacer_157">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>492</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <widget class="QPushButton" name="set_PQTMRESETODO">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGGEOFENCE">
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_3">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="3">
+        <widget class="QPushButton" name="set_PQTMCFGGEOFENCE">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_526">
+         <property name="text">
+          <string>PQTMCFGGEOFENCE</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="4">
+        <widget class="Line" name="line_143">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_57">
+         <property name="text">
+          <string>Sets/gets the geofence feature.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Query_PQTMCFGGEOFENCE">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>49</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="3" column="0" colspan="4">
+        <widget class="QGroupBox" name="groupBox_129">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout">
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_718">
+            <property name="text">
+             <string>Shape</string>
+            </property>
+           </widget>
+          </item>
+          <item row="8" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELon2">
+            <property name="text">
+             <string>Lon2</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELat1R">
+            <property name="text">
+             <string>Lat1/Radius</string>
+            </property>
+           </widget>
+          </item>
+          <item row="10" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELon3">
+            <property name="placeholderText">
+             <string>Longitude of fourth point.(Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_58">
+            <property name="text">
+             <string>Index</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBox_PQTMCFGGEOFENCEShape">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = A circle defined by its center and radius</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = A circle defined by a center and a point on the circle</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Triangle</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>3 = Quadrangle (such as square, rectangle, trapezium, etc.)</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELat1">
+            <property name="placeholderText">
+             <string>Circle radius of  Or  the latitude of the second  point.(Meter / Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="10" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELon3">
+            <property name="text">
+             <string>Lon3</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELon0">
+            <property name="text">
+             <string>Lon0</string>
+            </property>
+           </widget>
+          </item>
+          <item row="8" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELon2">
+            <property name="placeholderText">
+             <string>Longitude of third point.(Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QSpinBox" name="spinBoxPQTMCFGGEOFENCEIndex">
+            <property name="maximum">
+             <number>3</number>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELat0">
+            <property name="placeholderText">
+             <string>Latitude of first point.(Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBox_PQTMCFGGEOFENCEStatus">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = Disable</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Enable</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELon0">
+            <property name="placeholderText">
+             <string>Longitude of first point.(Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="9" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELat3">
+            <property name="placeholderText">
+             <string>Latitude of fourth point.(Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELat2">
+            <property name="text">
+             <string>Lat2</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELat2">
+            <property name="placeholderText">
+             <string>Latitude of third point.(Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELat0">
+            <property name="text">
+             <string>Lat0</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_717">
+            <property name="text">
+             <string>Status</string>
+            </property>
+           </widget>
+          </item>
+          <item row="9" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELat3">
+            <property name="text">
+             <string>Lat3</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QLineEdit" name="lineEditPQTMCFGGEOFENCELon1">
+            <property name="placeholderText">
+             <string>Longitude of second point.(Degree)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="label_PQTMCFGGEOFENCELon1">
+            <property name="text">
+             <string>Lon1</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_PQTMCFGANTENNA">
+      <layout class="QGridLayout" name="gridLayout_46">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_527">
+         <property name="text">
+          <string>PQTMCFGANTENNA</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_144">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_528">
+         <property name="text">
+          <string>Sets/gets the antenna working mode.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_142">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>245</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_141">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>423</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_PQTMCFGANTENNA">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_PQTMCFGANTENNA">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_16">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_45">
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGANTENNAPower">
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 = Power off</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Power on</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_62">
+            <property name="text">
+             <string>Mode</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_61">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Power</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxPQTMCFGANTENNAMode">
+            <item>
+             <property name="text">
+              <string>0 = Automatic mode</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Manual mode, using internal antenna</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Manual mode, using external antenna</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_ResetRequest">
+      <layout class="QGridLayout" name="gridLayout_3">
+       <item row="3" column="0" rowspan="2" colspan="3">
+        <widget class="QGroupBox" name="groupBox_17">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_47">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_63">
+            <property name="maximumSize">
+             <size>
+              <width>100</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>TypesOfRestarts</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxTypesOfRestarts">
+            <item>
+             <property name="text">
+              <string>HOT_START</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>WARM_START</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>COLD_START</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>FACTORY_RESET</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="6" column="0">
+        <spacer name="horizontalSpacer_142">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>512</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="2" column="0" colspan="3">
+        <widget class="QLabel" name="label_530">
+         <property name="text">
+          <string>Restarts the system and deletes positioning related information. Performs a specified group of reset 
+operations.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_145">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_529">
+         <property name="text">
+          <string>Reset Request (13002)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="1" colspan="2">
+        <widget class="QPushButton" name="Setting_ResetRequest">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="1">
+        <spacer name="verticalSpacer_143">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>341</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_ShutdownRequest">
+      <layout class="QGridLayout" name="gridLayout_4">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_531">
+         <property name="text">
+          <string>Shutdown Request (13005)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_146">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_532">
+         <property name="text">
+          <string>Powers off the module and sets whether to save the active configuration.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QGroupBox" name="groupBox_18">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_48">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_64">
+            <property name="maximumSize">
+             <size>
+              <width>100</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>ShutdownFlag</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxShutdownFlag">
+            <item>
+             <property name="text">
+              <string>0x00 = Save all active parameters to persistent storage</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 = Revert active configuration to previously saved values</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x02 = Reset active and saved configuration to default values</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <spacer name="verticalSpacer_144">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>315</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_143">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>512</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Setting_ShutdownFlag">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_SetGetConfiguration">
+      <layout class="QGridLayout" name="gridLayout_6">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_533">
+         <property name="text">
+          <string>Set Configuration (13100) &amp; Get Configuration (13101)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_147">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="3">
+        <widget class="QLabel" name="label_534">
+         <property name="text">
+          <string>Sets/Gets the parameters of a user configuration.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_19">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_49">
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxConfigurationFlags">
+            <item>
+             <property name="text">
+              <string>0x00 = The current value is set to a temporary run value</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 = The current value is set to the stored value</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_2">
+            <property name="text">
+             <string>Flags</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_65">
+            <property name="maximumSize">
+             <size>
+              <width>100</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>ParameterType</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxParameterType">
+            <item>
+             <property name="text">
+              <string>0x00 0x00 = Invalid</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x00 0x01 = UART 1 Baud Rate</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 0x01 = UART 2 Baud Rate</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_4">
+            <property name="text">
+             <string>ParameterValue</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxParameterValue">
+            <item>
+             <property name="text">
+              <string>None   = 0x00 0x00 0x00 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>115200 = 0x00 0xC2 0x01 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>230400 = 0x00 0x03 0x84 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>460800 = 0x00 0x08 0x07 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>921600 = 0x00 0x10 0x0E 0x00</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_145">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>261</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_144">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>431</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_SetGetConfiguration">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Setting_SetGetConfiguration">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_SaveConfiguration">
+      <layout class="QGridLayout" name="gridLayout_7">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_535">
+         <property name="text">
+          <string>Shutdown Request (13005)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_148">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_536">
+         <property name="text">
+          <string>Powers off the module and sets whether to save the active configuration.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QGroupBox" name="groupBox_20">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_50">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_66">
+            <property name="maximumSize">
+             <size>
+              <width>100</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>SaveAction</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxSaveAction">
+            <item>
+             <property name="text">
+              <string>0x00 = Save all active parameters to persistent storage</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 = Revert active configuration to previously saved values</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x02 = Reset active and saved configuration to default values</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <spacer name="verticalSpacer_146">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>315</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_145">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>512</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Setting_SaveConfiguration">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_SetGetMessageRate">
+      <layout class="QGridLayout" name="gridLayout_9">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_538">
+         <property name="text">
+          <string>Set Message Rate (13220) &amp; Get Message Rate (13221)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_149">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="3">
+        <widget class="QLabel" name="label_537">
+         <property name="text">
+          <string>Enables/disables an individual message on a specified output interface, or configures its output rate.
+&amp;Queries the current output interval for the specified requested message type.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_21">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_51">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_67">
+            <property name="maximumSize">
+             <size>
+              <width>100</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>TransportType</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboBoxProtocolTypeMSG">
+            <item>
+             <property name="text">
+              <string>0x01 = Debug</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x02 = NMEA</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_MessageID1">
+            <property name="text">
+             <string>MessageID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_5">
+            <property name="text">
+             <string>Index</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="comboBoxFlagsMSG">
+            <item>
+             <property name="text">
+              <string>0x00 = Current value is set to a temporary run value</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 = Current value is set to the stored value</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x11 = Current value as well as the previously unsaved temporary 
+run value are set to the stored value.</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QComboBox" name="comboBoxMessageID02">
+            <item>
+             <property name="text">
+              <string>0x00 0x00 = Invalid</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 0x00 = GGA</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x02 0x00 = GLL</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x03 0x00 = GSA</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x04 0x00 = GSV</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x05 0x00 = RMC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x06 0x00 = VTG</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0xB0 0x04 = PQTMVERNO</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0xE8 0x03 = P1CALSTATUS</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxIndex">
+            <item>
+             <property name="text">
+              <string>0x00 = Invalid</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 = UART 1</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x02 = UART 2</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxTransportType">
+            <item>
+             <property name="text">
+              <string>0x01 = Serial Port</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_6">
+            <property name="text">
+             <string>ParameterValue</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_12">
+            <property name="text">
+             <string>Flags</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="1">
+           <widget class="QComboBox" name="comboBoxMessageRate">
+            <item>
+             <property name="text">
+              <string>0x00 = Disable</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 = Output message at default rate</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x02 = 10 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x03 = 20 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x04 = 40 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x05 = 50 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x06 = 100 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x07 = 200 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x08 = 500 ms</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x09 = 1 s</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x0A = 2 s</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x0B = 5 s</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x0C = 10 s</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="label_MessageID2">
+            <property name="text">
+             <string>MessageID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="0">
+           <widget class="QLabel" name="label_MessageRate00">
+            <property name="text">
+             <string>MessageRate</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxParameterValueMSG">
+            <item>
+             <property name="text">
+              <string>None   = 0x00 0x00 0x00 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>115200 = 0x00 0xC2 0x01 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>230400 = 0x00 0x03 0x84 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>460800 = 0x00 0x08 0x07 0x00</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>921600 = 0x00 0x10 0x0E 0x00</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_11">
+            <property name="text">
+             <string>ProtocolType</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QComboBox" name="comboBoxMessageID01">
+            <item>
+             <property name="text">
+              <string>0xF8 0x2A = 11000</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0xF9 0x2A = 11101</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0xFA 0x2A = 11102</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0xFB 0x2A = 11103</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0xFC 0x2A = 11104</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="8" column="0">
+           <widget class="QLabel" name="label_MessageRate01">
+            <property name="text">
+             <string>MessageRate</string>
+            </property>
+           </widget>
+          </item>
+          <item row="8" column="1">
+           <widget class="QComboBox" name="comboBoxMessageRate01">
+            <item>
+             <property name="text">
+              <string>0x00 = Disable</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x01 = Output message at default rate</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_147">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>84</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_146">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>431</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_SetGetMessageRate">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Setting_SetGetMessageRate">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_RCC">
+      <layout class="QGridLayout" name="gridLayout_11">
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_RCC">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_52">
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_55">
+            <property name="text">
+             <string>Config. Block</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_13">
+            <property name="text">
+             <string>Config. Page Mask</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QSpinBox" name="spinBoxConfigPageNumber"/>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboBoxContinueonNextMessage">
+            <item>
+             <property name="text">
+              <string>0 = End</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Continue on next message (for output only)</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="label_14">
+            <property name="text">
+             <string>Config. Word</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QSpinBox" name="spinBoxConfigPageMask">
+            <property name="maximum">
+             <number>15</number>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_59">
+            <property name="text">
+             <string>CDB Write Flag</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QLineEdit" name="lineEditConfigWord">
+            <property name="text">
+             <string>0x00000000</string>
+            </property>
+            <property name="maxLength">
+             <number>10</number>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_56">
+            <property name="text">
+             <string>Continue on Next Message</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxConfigBlock">
+            <item>
+             <property name="text">
+              <string>0 = Not used  in input message</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = Current configuration (RAM)</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>2 = Default configuration</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>3 = NVM stored configuration</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_68">
+            <property name="text">
+             <string>Config. Page Number</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="comboBoxCDBWriteFlag">
+            <item>
+             <property name="text">
+              <string>0 = No</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>1 = CDB Write (for input only)</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_60">
+            <property name="text">
+             <string>Response ID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEditResponseID">
+            <property name="text">
+             <string>1</string>
+            </property>
+            <property name="maxLength">
+             <number>6</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_540">
+         <property name="text">
+          <string>RCC (Subtype ID = 2)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_150">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="3">
+        <widget class="QLabel" name="label_539">
+         <property name="text">
+          <string>Receiver Configuration and Control</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Setting_RCC">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_3">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_RCC">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_10">
+      <layout class="QGridLayout" name="gridLayout_15">
+       <item row="6" column="1">
+        <widget class="QPushButton" name="Setting_PVT">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="0">
+        <spacer name="horizontalSpacer_4">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_541">
+         <property name="text">
+          <string>Receiver Position, Velocity and Time (PVT).</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QGroupBox" name="groupBox_PVT">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_53">
+          <item row="3" column="1">
+           <widget class="QLineEdit" name="lineEdit"/>
+          </item>
+          <item row="2" column="1">
+           <widget class="QLineEdit" name="lineEditConfigWord_2"/>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="lineEditConfigPageMask_2"/>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEditConfigPageNumber_2"/>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_18">
+            <property name="text">
+             <string>TextLabel</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="label_20">
+            <property name="text">
+             <string>TextLabel</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_17">
+            <property name="text">
+             <string>TextLabel</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_19">
+            <property name="text">
+             <string>TextLabel</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QLineEdit" name="lineEdit_4"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_16">
+            <property name="text">
+             <string>Config. Page Mask</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_15">
+            <property name="text">
+             <string>Config. Word</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QLineEdit" name="lineEdit_3"/>
+          </item>
+          <item row="4" column="1">
+           <widget class="QLineEdit" name="lineEdit_2"/>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_69">
+            <property name="text">
+             <string>Config. Page Number</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="0">
+           <widget class="QLabel" name="label_21">
+            <property name="text">
+             <string>TextLabel</string>
+            </property>
+           </widget>
+          </item>
+          <item row="8" column="0">
+           <widget class="QLabel" name="label_22">
+            <property name="text">
+             <string>TextLabel</string>
+            </property>
+           </widget>
+          </item>
+          <item row="7" column="1">
+           <widget class="QLineEdit" name="lineEdit_5"/>
+          </item>
+          <item row="8" column="1">
+           <widget class="QLineEdit" name="lineEdit_6"/>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_151">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_542">
+         <property name="text">
+          <string>PVT (Subtype ID = 4)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <spacer name="verticalSpacer_4">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>76</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCCFG_UART">
+      <layout class="QGridLayout" name="gridLayout_16">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_543">
+         <property name="text">
+          <string>QGC-CFG-UART (0x02 0x01)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_140">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_544">
+         <property name="text">
+          <string>Sets/gets the UART interface configuration.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QGroupBox" name="groupBox_22">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_29">
+          <item row="5" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_UARTStopBit">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>1 = 1 stop bit</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_44">
+            <property name="text">
+             <string>StopBit</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_UARTParity">
+            <item>
+             <property name="text">
+              <string>0 = No parity</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_UARTBaudRate">
+            <property name="currentIndex">
+             <number>2</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>115200</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>230400</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>460800</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>921600</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_50">
+            <property name="text">
+             <string>IntfID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_UARTDataBit">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>8 = 8 bits</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_48">
+            <property name="text">
+             <string>BaudRate</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_45">
+            <property name="maximumSize">
+             <size>
+              <width>57</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Status</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_46">
+            <property name="text">
+             <string>Parity</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_UARTStatus">
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0x01 = Enabled</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_51">
+            <property name="text">
+             <string>DataBit</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_UARTIntfID">
+            <item>
+             <property name="text">
+              <string>0x01</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="4" column="2">
+        <spacer name="verticalSpacer_140">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>250</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_140">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>531</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_QGCCFG_UART">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Set_QGCCFG_UART">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCCFG_MSG">
+      <layout class="QGridLayout" name="gridLayout_17">
+       <item row="2" column="1" colspan="2">
+        <widget class="QLabel" name="label_71">
+         <property name="text">
+          <string>Sets/Gets message output rate on the current interface (UART).</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="2">
+        <spacer name="horizontalSpacer_5">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <spacer name="verticalSpacer_5">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="0" column="1" colspan="4">
+        <widget class="QLabel" name="label_491">
+         <property name="text">
+          <string>QGC-CFG-MSG (0x02 0x10)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="4">
+        <widget class="QPushButton" name="Query_QGCCFG_MSG">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="5">
+        <widget class="QPushButton" name="Set_QGCCFG_MSG">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1" colspan="5">
+        <widget class="QGroupBox" name="groupBox">
+         <property name="title">
+          <string/>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_18">
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_MSGMsgVer">
+            <property name="currentIndex">
+             <number>1</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0x02</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x03</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_MSGIMUIndex">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <item>
+             <property name="text">
+              <string>0x01 = IMU1</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>0x02 = IMU2</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_IMUIndex">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="text">
+             <string>IMUIndex</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_MsgVer">
+            <property name="text">
+             <string>MsgVer</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_MSGRate">
+            <property name="currentIndex">
+             <number>3</number>
+            </property>
+            <item>
+             <property name="text">
+              <string>0 Hz</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>10 Hz</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>50 Hz</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>100 Hz</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>200 Hz</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>400 Hz</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_53">
+            <property name="maximumSize">
+             <size>
+              <width>87</width>
+              <height>16777215</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>MsgSupported</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QComboBox" name="comboBoxQGCCFG_MSGMsgSupported">
+            <property name="font">
+             <font>
+              <family>Arial</family>
+             </font>
+            </property>
+            <item>
+             <property name="text">
+              <string>QGC-SEN-IMU (0x10 0x01)</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_28">
+            <property name="text">
+             <string>Rate</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="1" column="1" colspan="5">
+        <widget class="Line" name="line_167">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCCTL_RST">
+      <layout class="QGridLayout" name="gridLayout_19">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_496">
+         <property name="text">
+          <string>QGC-CTL-RST (0x03 0x01)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_168">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QLabel" name="label_72">
+         <property name="text">
+          <string>Restarts the IMU system.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0">
+        <spacer name="verticalSpacer_7">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>432</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="1">
+        <spacer name="horizontalSpacer_6">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>583</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="2">
+        <widget class="QPushButton" name="Set_QGCCTL_RTS">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCCTL_PAR">
+      <layout class="QGridLayout" name="gridLayout_20">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_579">
+         <property name="text">
+          <string>QGC-CTL-PAR (0x03 0x02)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="5">
+        <widget class="Line" name="line_177">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_73">
+         <property name="maximumSize">
+          <size>
+           <width>55</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>Mode</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1" colspan="4">
+        <widget class="QComboBox" name="comboBoxQGCCTL_PARMode">
+         <item>
+          <property name="text">
+           <string>0x01 = Save</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>0x02 = Restore</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item row="3" column="2">
+        <spacer name="verticalSpacer_10">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="3">
+        <spacer name="horizontalSpacer_9">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="4">
+        <widget class="QPushButton" name="Set_QGCCTL_PAR">
+         <property name="text">
+          <string>Setting</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCINF_VER">
+      <layout class="QGridLayout" name="gridLayout_21">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_603">
+         <property name="text">
+          <string>QGC-INF-VER (0x06 0x01)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QLineEdit" name="lineEditFVersion">
+         <property name="font">
+          <font>
+           <family>Arial Unicode MS</family>
+          </font>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_QGCINF_VER">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_178">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_74">
+         <property name="text">
+          <string>Firmware Version:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_10">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="4" column="0">
+        <spacer name="verticalSpacer_6">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>404</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCINF_SN">
+      <layout class="QGridLayout" name="gridLayout_30">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_580">
+         <property name="text">
+          <string>QGC-INF-SN (0x06 0x02)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_179">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_75">
+         <property name="text">
+          <string>SNID</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1" colspan="2">
+        <widget class="QComboBox" name="comboBoxQGCINF_SNSNID">
+         <item>
+          <property name="text">
+           <string>0x01 = Module serial number</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QLineEdit" name="lineEditQGCINF_SNINFSN">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="0">
+        <spacer name="verticalSpacer_8">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>399</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <spacer name="horizontalSpacer_7">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>577</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Query_QGCINF_SN">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCINF_INTVER">
+      <layout class="QGridLayout" name="gridLayout_32">
+       <item row="0" column="0" colspan="2">
+        <widget class="QLabel" name="label_581">
+         <property name="text">
+          <string>QGC-INF-INTVER (0x06 0x10)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="3">
+        <widget class="Line" name="line_180">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_76">
+         <property name="text">
+          <string>VerID</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1" colspan="2">
+        <widget class="QComboBox" name="comboBoxQGCINF_INTVERID">
+         <item>
+          <property name="text">
+           <string>0x01 = MainVer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>0x02 = SubVer</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>0x0C = IMU Algo</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="3">
+        <widget class="QLineEdit" name="lineEditQGCINF_INTVERID">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="0">
+        <spacer name="verticalSpacer_9">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>399</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <spacer name="horizontalSpacer_8">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>577</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="2">
+        <widget class="QPushButton" name="Query_QGCINF_INTVER">
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_QGCSEN_IMUCALSTATUS">
+      <layout class="QGridLayout" name="gridLayout_42">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_604">
+         <property name="text">
+          <string>QGC-SEN-IMUCALSTATUS (0x10 0x02)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="Line" name="line_181">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="label_77">
+         <property name="text">
+          <string>Queries the IMU status information.</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0" colspan="2">
+        <widget class="QLineEdit" name="lineEditQGCSEN_IMUCALSTATUS">
+         <property name="font">
+          <font>
+           <family>Arial Unicode MS</family>
+          </font>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="0">
+        <spacer name="verticalSpacer_11">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>404</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="0">
+        <spacer name="horizontalSpacer_11">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>612</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item row="5" column="1">
+        <widget class="QPushButton" name="Query_QGCSEN_IMUCALSTATUS">
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="text">
+          <string>Query</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_4"/>
+    </widget>
+   </item>
+   <item row="1" column="0" colspan="2">
+    <widget class="QTextEdit" name="textEdit">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>150</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="0">
+    <widget class="QTreeWidget" name="treeWidget">
+     <property name="minimumSize">
+      <size>
+       <width>200</width>
+       <height>0</height>
+      </size>
+     </property>
+     <property name="verticalScrollBarPolicy">
+      <enum>Qt::ScrollBarAsNeeded</enum>
+     </property>
+     <property name="horizontalScrollBarPolicy">
+      <enum>Qt::ScrollBarAsNeeded</enum>
+     </property>
+     <property name="tabKeyNavigation">
+      <bool>false</bool>
+     </property>
+     <property name="expandsOnDoubleClick">
+      <bool>true</bool>
+     </property>
+     <property name="columnCount">
+      <number>2</number>
+     </property>
+     <column>
+      <property name="text">
+       <string>QGMI</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>subWidget</string>
+      </property>
+     </column>
+     <item>
+      <property name="text">
+       <string>NMEA Protocol</string>
+      </property>
+      <property name="text">
+       <string>page</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>PQTM Messages</string>
+       </property>
+       <property name="text">
+        <string>page</string>
+       </property>
+       <item>
+        <property name="text">
+         <string>PQTMCOLD</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCOLD</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMWARM</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMWARM</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMHOT</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMHOT</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMSRR</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMSRR</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMVERNO</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMVERNO</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGFIXRATE</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGFIXRATE</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGNMEADP</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGNMEADP</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGMSGRATE</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGMSGRATE</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGUART</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGUART</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGPROT</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGPROT</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMSAVEPAR</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMSAVEPAR</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMRESTOREPAR</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMRESTOREPAR</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMGNSSSTART</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMGNSSSTART</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMGNSSSTOP</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMGNSSSTOP</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGSBAS</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGSBAS</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGCNST</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGCNST</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMUNIQID</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMUNIQID</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMDEBUGON</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMDEBUGON</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMDEBUGOFF</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMDEBUGOFF</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGPPS</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGPPS</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGRTCM</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGRTCM</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGNMEATID</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGNMEATID</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGODO</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGODO</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMRESETODO</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMRESETODO</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGGEOFENCE</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGGEOFENCE</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PQTMCFGANTENNA</string>
+        </property>
+        <property name="text">
+         <string>page_PQTMCFGANTENNA</string>
+        </property>
+       </item>
+      </item>
+     </item>
+     <item>
+      <property name="text">
+       <string>Binary Protocol</string>
+      </property>
+      <property name="text">
+       <string>page</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>Reset Request (13002)</string>
+       </property>
+       <property name="text">
+        <string>page_ResetRequest</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Shutdown Request (13005)</string>
+       </property>
+       <property name="text">
+        <string>page_ShutdownRequest</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Set Configuration (13100)&amp;Get Configuration (13101)</string>
+       </property>
+       <property name="text">
+        <string>page_SetGetConfiguration</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Save Configuration (13102)</string>
+       </property>
+       <property name="text">
+        <string>page_SaveConfiguration</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Set Message Rate (13220) &amp; Get Message Rate (13221)</string>
+       </property>
+       <property name="text">
+        <string>page_SetGetMessageRate</string>
+       </property>
+      </item>
+     </item>
+     <item>
+      <property name="text">
+       <string>Proprietary RTCM Protocol</string>
+      </property>
+      <property name="text">
+       <string>page</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>RCC</string>
+       </property>
+       <property name="text">
+        <string>page_RCC</string>
+       </property>
+      </item>
+     </item>
+     <item>
+      <property name="text">
+       <string>QGC Protocol</string>
+      </property>
+      <property name="text">
+       <string>page</string>
+      </property>
+      <item>
+       <property name="text">
+        <string>CFG Messages</string>
+       </property>
+       <property name="text">
+        <string>page</string>
+       </property>
+       <item>
+        <property name="text">
+         <string>UART (0x02 0x01)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCCFG_UART</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>MSG (0x02 0x10)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCCFG_MSG</string>
+        </property>
+       </item>
+      </item>
+      <item>
+       <property name="text">
+        <string>CTL Messages</string>
+       </property>
+       <property name="text">
+        <string>page</string>
+       </property>
+       <item>
+        <property name="text">
+         <string>RST (0x03 0x01)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCCTL_RST</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>PAR (0x03 0x02)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCCTL_PAR</string>
+        </property>
+       </item>
+      </item>
+      <item>
+       <property name="text">
+        <string>INF Messages</string>
+       </property>
+       <property name="text">
+        <string>page</string>
+       </property>
+       <item>
+        <property name="text">
+         <string>VER (0x06 0x01)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCINF_VER</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>SN (0x06 0x02)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCINF_SN</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>INTVER (0x06 0x10)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCINF_INTVER</string>
+        </property>
+       </item>
+      </item>
+      <item>
+       <property name="text">
+        <string>SEN Messages</string>
+       </property>
+       <property name="text">
+        <string>page</string>
+       </property>
+       <item>
+        <property name="text">
+         <string>IMUCALSTATUS (0x10 0x02)</string>
+        </property>
+        <property name="text">
+         <string>page_QGCSEN_IMUCALSTATUS</string>
+        </property>
+       </item>
+      </item>
+     </item>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="../../../../res/res.qrc"/>
+ </resources>
+ <connections/>
+</ui>

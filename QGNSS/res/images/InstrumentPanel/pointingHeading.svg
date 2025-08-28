@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="201px" viewBox="0 0 200 201" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>表盘指向</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="表盘指向" transform="translate(-0, 0.1731)">
+            <rect id="矩形" fill="#D8D8D8" opacity="0" x="0" y="0" width="200" height="200"></rect>
+            <polygon id="三角形" fill="#FF5636" transform="translate(100, 15.8269) rotate(-540) translate(-100, -15.8269)" points="100 12.826859 104 18.826859 96 18.826859"></polygon>
+            <polygon id="三角形" fill="#161414" transform="translate(184.3463, 99.8269) rotate(-450) translate(-184.3463, -99.8269)" points="184.346282 96.826859 188.346282 102.826859 180.346282 102.826859"></polygon>
+            <polygon id="三角形" fill="#161414" transform="translate(100.1731, 184) rotate(-360) translate(-100.1731, -184)" points="100.173141 181 104.173141 187 96.173141 187"></polygon>
+            <polygon id="三角形" fill="#161414" transform="translate(15.8269, 100) rotate(-630) translate(-15.8269, -100)" points="15.826859 97 19.826859 103 11.826859 103"></polygon>
+        </g>
+    </g>
+</svg>
